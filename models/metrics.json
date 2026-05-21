@@ -1,0 +1,134 @@
+{
+  "best_model": "Logistic Regression",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.907,
+      "precision": 0.9129,
+      "recall": 0.8999,
+      "f1_score": 0.9063,
+      "confusion_matrix": [
+        [
+          4548,
+          506
+        ],
+        [
+          434,
+          4620
+        ]
+      ],
+      "report": {
+        "fake": {
+          "precision": 0.9128863910076275,
+          "recall": 0.8998812821527503,
+          "f1-score": 0.9063371861299322,
+          "support": 5054.0
+        },
+        "real": {
+          "precision": 0.9012875536480687,
+          "recall": 0.9141274238227147,
+          "f1-score": 0.9076620825147348,
+          "support": 5054.0
+        },
+        "accuracy": 0.9070043529877325,
+        "macro avg": {
+          "precision": 0.9070869723278481,
+          "recall": 0.9070043529877325,
+          "f1-score": 0.9069996343223334,
+          "support": 10108.0
+        },
+        "weighted avg": {
+          "precision": 0.9070869723278482,
+          "recall": 0.9070043529877325,
+          "f1-score": 0.9069996343223335,
+          "support": 10108.0
+        }
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.8281,
+      "precision": 0.8508,
+      "recall": 0.7956,
+      "f1_score": 0.8223,
+      "confusion_matrix": [
+        [
+          4021,
+          1033
+        ],
+        [
+          705,
+          4349
+        ]
+      ],
+      "report": {
+        "fake": {
+          "precision": 0.8508252221752011,
+          "recall": 0.795607439651761,
+          "f1-score": 0.8222903885480572,
+          "support": 5054.0
+        },
+        "real": {
+          "precision": 0.8080639167595689,
+          "recall": 0.8605065294815988,
+          "f1-score": 0.8334610962054427,
+          "support": 5054.0
+        },
+        "accuracy": 0.8280569845666799,
+        "macro avg": {
+          "precision": 0.829444569467385,
+          "recall": 0.8280569845666799,
+          "f1-score": 0.82787574237675,
+          "support": 10108.0
+        },
+        "weighted avg": {
+          "precision": 0.8294445694673849,
+          "recall": 0.8280569845666799,
+          "f1-score": 0.82787574237675,
+          "support": 10108.0
+        }
+      }
+    },
+    "Naive Bayes": {
+      "accuracy": 0.8585,
+      "precision": 0.8658,
+      "recall": 0.8486,
+      "f1_score": 0.8571,
+      "confusion_matrix": [
+        [
+          4289,
+          765
+        ],
+        [
+          665,
+          4389
+        ]
+      ],
+      "report": {
+        "fake": {
+          "precision": 0.8657650383528462,
+          "recall": 0.8486347447566284,
+          "f1-score": 0.8571143085531575,
+          "support": 5054.0
+        },
+        "real": {
+          "precision": 0.8515715948777648,
+          "recall": 0.868421052631579,
+          "f1-score": 0.8599137931034483,
+          "support": 5054.0
+        },
+        "accuracy": 0.8585278986941037,
+        "macro avg": {
+          "precision": 0.8586683166153055,
+          "recall": 0.8585278986941036,
+          "f1-score": 0.8585140508283029,
+          "support": 10108.0
+        },
+        "weighted avg": {
+          "precision": 0.8586683166153056,
+          "recall": 0.8585278986941037,
+          "f1-score": 0.858514050828303,
+          "support": 10108.0
+        }
+      }
+    }
+  }
+}
